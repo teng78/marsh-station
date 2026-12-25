@@ -1,0 +1,56 @@
+#-----------------------------------------------------------
+# xsim v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Sun Dec 20 01:39:45 2026
+# Process ID: 12980
+# Current directory: out/sim_tilt12
+# Command line: xsim.exe -mode tcl -source {xsim.dir/tilt12/xsim_script.tcl}
+# Log file: out/sim_tilt12/xsim.log
+# Journal file: out/sim_tilt12\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/tilt12/xsim_script.tcl
+# xsim {tilt12} -autoloadwcfg -runall
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+run -all
+PASS all 65536 tilt projections, half gain, dead zone 64, clip 192
+fault= 0 t=                5000
+SPI transaction 0000000b00000000 n=         40
+fault= 1 t=            24155000
+SPI transaction 0000000b00000000 n=         40
+SPI transaction 00000000000a2d00 n=         24
+SPI transaction 00000000000a2c14 n=         24
+SPI transaction 00000000000a2d12 n=         24
+SPI transaction 000000000b2c0000 n=         32
+SPI transaction 00000000000b0b00 n=         24
+SPI transaction 00000000000b0b00 n=         24
+SPI transaction 00000000000b0b00 n=         24
+SPI transaction 00000000000b0b00 n=         24
+SPI transaction 00000000000b0b00 n=         24
+fault= 3 t=           974955000
+fault= 0 t=          2098075000
+fault= 3 t=          3647075000
+fault= 0 t=          3784595000
+PASS ADXL362 cold=240 runtime=31 one-shot soft recovery, ID, delay, rearm
+fault= 4 t=          3815075000
+fault= 0 t=          3940835000
+fault= 6 t=          3964635000
+fault= 0 t=          4090395000
+fault= 2 t=          5186075000
+fault= 0 t=          5311835000
+fault= 1 t=          6607235000
+fault= 0 t=          6732995000
+fault= 5 t=          6954335000
+fault= 0 t=          7080095000
+Recovered after wrong ID, stale, OOR, status, config, link loss and SPI watchdog
+fault= 3 t=         11287815000
+fault= 0 t=         11425335000
+fault= 3 t=         15257135000
+fault= 0 t=         15394655000
+PASS 18 poses through SPI and MMIO, board medians, cross-axis, no Z swap, retain center on retry, SW2 rebase
+PASS R12 BTNU desktop bounce, held across owners, new make, wrap, reset
+PASS tilt SPI, 32 stable, median/IIR, switch kill, reset, 20ms make/break, buttons, rearm
+$finish called at time : 16869520 ns : File "sim/tilt.sv" Line 180
+exit
+INFO: [Common 17-206] Exiting xsim at Sun Dec 20 01:39:56 2026...

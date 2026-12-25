@@ -1,0 +1,5 @@
+PASS empty, binary, reuse, 5376 byte flips + 5376 truncations, repaired CRC corruptions, wrap and conflicts
+PASS 64 nodes, 256 blocks, 4096 bytes, depth 46, 95-byte path
+PASS 1792 power cuts at erase/payload/header/commit, wrong readback, I/O refusal
+PASS 1000 randomized saves + boots and external byte model, 514 generations
+PASS codec, input service calls 6994538

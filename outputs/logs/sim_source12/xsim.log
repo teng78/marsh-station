@@ -1,0 +1,20 @@
+#-----------------------------------------------------------
+# xsim v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Sun Dec 20 01:49:14 2026
+# Process ID: 30916
+# Current directory: out/sim_source12
+# Command line: xsim.exe -mode tcl -source {xsim.dir/source12/xsim_script.tcl}
+# Log file: out/sim_source12/xsim.log
+# Journal file: out/sim_source12\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/source12/xsim_script.tcl
+# xsim {source12} -autoloadwcfg -runall
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+run -all
+PASS R9 34 SPI pages including dictionary boundary and last partial page
+$finish called at time : 14176214 ns : File "sim/source.sv" Line 32
+exit
+INFO: [Common 17-206] Exiting xsim at Sun Dec 20 01:49:24 2026...

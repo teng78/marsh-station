@@ -1,0 +1,49 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marsh Station · R9 实板回放</title>
+<style>
+:root{color-scheme:dark;--mint:#72e6c1;--gold:#ffcc84;--dim:#9eb5c2;--line:#2b3d4b;--bg:#0d1823} *{box-sizing:border-box}
+body{margin:0 auto;max-width:1190px;padding:0 28px 45px;color:#ecf1ee;background:var(--bg);font:15px/1.6 "Microsoft YaHei",sans-serif}
+header,nav,.bar,.switch,.stat{display:flex;align-items:center}header,.bar{justify-content:space-between}header{border-bottom:1px solid var(--line);padding:23px 0 18px}b,small,button,strong{font-family:Consolas,"Microsoft YaHei",monospace}b{font-size:19px;letter-spacing:1px}i{display:inline-block;height:17px;width:5px;background:var(--gold);box-shadow:8px -4px var(--mint),16px 2px #89afff;margin:0 23px 0 0}
+small{font-size:13px;letter-spacing:.4px;color:var(--dim)}strong{color:var(--mint);font-size:19px}h1{font-size:27px;line-height:1.15}h2{font-size:18px;margin-top:2em}p{color:var(--dim);margin:9px 0 19px}
+nav{flex-wrap:wrap;gap:7px;margin:18px 0}button{font-weight:600;font-size:14px;cursor:pointer;border:1px solid var(--line);padding:7px 13px;border-radius:5px;background:#142536;color:#bdd1e1}button:hover{border-color:var(--mint);color:white}button[aria-pressed=true]{background:var(--mint);border-color:var(--mint);color:#0e2025}.switch{gap:6px}
+main{display:grid;grid-template-columns:minmax(0,800px) minmax(220px,1fr);gap:30px;align-items:start}
+img{display:block;width:100%;height:auto;background:#050b14;image-rendering:pixelated;outline:1px solid #314759}
+aside{border-top:3px solid var(--mint);padding-top:9px}aside h2{margin:7px 0;font-size:25px}.stat{justify-content:space-between;border-bottom:1px solid var(--line);padding:9px 0;color:#bcd1dd}table{width:100%;text-align:right;border-collapse:collapse;white-space:nowrap;font:15px/1.7 Consolas,"Microsoft YaHei",monospace}td,th{border-bottom:1px solid var(--line);padding:9px 10px}td:first-child,th:first-child{text-align:left}th{font-weight:400;color:#a8beca}td:nth-child(3){color:var(--mint)}.scroll{overflow:auto}
+@media(max-width:850px){main{grid-template-columns:1fr}body{padding:0 15px 25px}header small{display:none}.bar{flex-wrap:wrap}}
+</style></head><body>
+<header><b><i></i>MARSH STATION　<span style="color:var(--mint)">R9</span></b><small>NEXYS A7-100T　/　RV32I　/　DDR2</small></header>
+<div class="bar"><h1>实板画面回放</h1><div class="switch"><button id="hd" aria-pressed="true">800 × 600</button><button id="lo" aria-pressed="false">低清对照</button></div></div>
+<nav id="pages"></nav><main>
+<img id="frame" alt="板端图形指令回放" width="800" height="600">
+<aside aria-live="polite"><small id="number"></small><h2 id="title"></h2><p id="hint"></p><div id="vals"></div><p id="mode"></p><small>使用左右方向键切换页面</small></aside>
+</main><h2>连续采样</h2><p>串口帧率统计收到的有效数据包，新帧率只统计画面提交序号发生变化的帧。相同画面重复传输时，两项数值会不同。</p>
+<div class="scroll"><table><thead><tr><th>场景</th><th>秒</th><th>串口帧 / 秒</th><th>新帧 / 秒</th><th>平均字节 / 帧</th><th>增量节省</th><th>间隔 P95</th><th>序号缺口</th></tr></thead><tbody id="metrics"></tbody></table></div>
+<h2>Windows 实时绘图</h2><p>配套查看器直接接收板卡数据，使用自身的计时器与绘图函数绘制到离屏画布。绘图率包括重复画面，更新率只计算绘制时观测到的序号变化。显示器的物理刷新率未测。</p>
+<div class="scroll"><table><thead><tr><th>场景</th><th>秒</th><th>收包 / 秒</th><th>绘图 / 秒</th><th>更新 / 秒</th><th>CRC 错误</th><th>序号缺口</th></tr></thead><tbody id="win"></tbody></table></div>
+<h2>板上资源与验证边界</h2><p id="limits"></p>
+<script>
+const d=@DATA@, el=x=>document.getElementById(x);
+let index=0,high=true;
+const names={auto:'自动射击',monitor_fast:'系统监视',desktop_fast:'桌面',fire_series:'火焰',water_series:'水波',stars_series:'星空',sort_series:'排序',fib_series:'斐波那契',hello_series:'Hello'};
+d.pages.forEach((p,i)=>{const b=document.createElement('button');b.innerText=p.title;b.onclick=()=>show(i);el('pages').appendChild(b)});
+function show(n){
+index=(n+d.pages.length)%d.pages.length;const p=d.pages[index];
+[...el('pages').children].forEach((b,i)=>b.setAttribute('aria-pressed',index===i));
+el('lo').setAttribute('aria-pressed',!high);el('hd').setAttribute('aria-pressed',high);
+el('frame').src=high?p.image:p.low;el('frame').alt=p.title;el('title').innerText=p.title;el('hint').innerText=p.hint;
+el('number').innerText='FRAME '+String(index+1).padStart(2,'0')+' / '+d.pages.length;
+el('vals').innerHTML=[['绘制命令',p.ops],['GPU 帧序号',p.epoch],['传输类型',p.key?'关键帧':'增量帧'],['传输块',p.dirty],['串口数据',p.packet+' B']].map(v=>'<div class="stat">'+v[0]+'<strong>'+v[1]+'</strong></div>').join('');
+el('mode').innerText=high?'配套查看器从板端发出的同帧指令与资源还原原生像素。':'同一帧按旧版 160 × 120 和 RGB332 中心采样规则缩小，再按近邻放大。';
+}
+el('hd').onclick=()=>{high=true;show(index)};el('lo').onclick=()=>{high=false;show(index)};
+window.onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();show(index+(e.key==='ArrowRight'?1:-1))}};
+for(let [s,m] of Object.entries(d.streams)){
+const id=s.replaceAll('\\','/').split('/'),label=(names[id.at(-1)]||s)+(id.at(-1)==='auto'?(s.includes('mouse')?' · 鼠标':' · 键盘'):'');
+const tr=document.createElement('tr');[label,m.seconds,m.uart_fps,m.fresh_epoch_hz,m.average_B,m.savings_percent+'%',m.p95_ms+' ms',m.sequence_missing].forEach(x=>{const td=document.createElement('td');td.innerText=x;tr.appendChild(td)});el('metrics').appendChild(tr)}
+const labels={desktop:'桌面',monitor:'系统监视',turn:'转动视角',fire:'火焰',water:'水波'};
+for(const r of d.win){
+const tr=document.createElement('tr');[labels[r.scene],r.seconds,r.rx_hz,r.paint_hz,r.epoch_hz,r.bad,r.skips].forEach(x=>{const td=document.createElement('td');td.innerText=x;tr.appendChild(td)});el('win').appendChild(tr)}
+const a=d.stats;
+el('limits').innerText='使用 '+a.bram+' / 135 块 BRAM，空余 '+a.remaining+' 块。布线后建立与保持裕量分别为 '+a.wns+' ns 和 '+a.whs+' ns。共复核 '+a.frames+' 个高清图形包，'+a.snapshots+' 次完整 DDR2 静帧回读与高清画面逐像素一致。数据来自数字链路，未连接 VGA 显示器。';
+show(0);
+</script></body></html>

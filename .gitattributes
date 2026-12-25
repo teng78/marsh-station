@@ -1,0 +1,14 @@
+# Preserve the original hardware input hashes even on Windows checkouts.
+* -text
+*.png binary
+*.bit binary
+*.bin binary
+*.elf binary
+*.exe binary
+*.raw binary
+*.pdf binary
+boot/parser binary
+boot/*.hex linguist-generated
+generated/** linguist-generated
+outputs/** linguist-generated
+out/** linguist-generated

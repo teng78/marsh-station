@@ -1,0 +1,11 @@
+PASS adapter case 0 changes=12 polls=1644
+PASS adapter case 1 changes=6 polls=984
+PASS adapter case 2 changes=6 polls=988
+PASS adapter case 3 changes=6 polls=1249
+PASS adapter case 4 changes=6 polls=2749
+PASS adapter case 5 changes=6 polls=1249
+PASS adapter case 6 changes=8 polls=1371
+PASS adapter case 7 changes=9 polls=1271
+PASS adapter case 8 changes=9 polls=1290
+PASS adapter case 9 changes=6 polls=987
+PASS adapter case 10 changes=12 polls=1536

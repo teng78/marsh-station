@@ -1,0 +1,31 @@
+#-----------------------------------------------------------
+# xsim v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Sun Dec 20 01:40:25 2026
+# Process ID: 27184
+# Current directory: out/sim_probe12
+# Command line: xsim.exe -mode tcl -source {xsim.dir/probe12/xsim_script.tcl}
+# Log file: out/sim_probe12/xsim.log
+# Journal file: out/sim_probe12\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/probe12/xsim_script.tcl
+# xsim {probe12} -autoloadwcfg -runall
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+run -all
+t=               10000 LED Xxxx PC=xxxxxxxx owner=0 hash=00000000
+t=               10000 LED X000 PC=00000000 owner=0 hash=00000000
+t=               50000 LED 0000 PC=00000000 owner=0 hash=00000000
+R5 Desktop PC=80016130
+t=         19973670000 LED 0313 PC=80016130 owner=0 hash=00000000
+t=         33527310000 LED 06a4 PC=80013c28 owner=3 hash=028cb34d
+t=         36726110000 LED 06a3 PC=80013c28 owner=3 hash=028cb34d
+t=         39923550000 LED 06a2 PC=80013c28 owner=3 hash=028cb34d
+t=         43121510000 LED 06a1 PC=80013c28 owner=3 hash=028cb34d
+t=         46304510000 LED 0600 PC=80013c28 owner=3 hash=028cb34d
+PASS R6 RV32I heat step 1 PC=80013c28 hash=03f711ac dummy frame sink
+$finish called at time : 67915150 ns : File "sim/probe.sv" Line 136
+run: Time (s): cpu = 00:00:04 ; elapsed = 00:08:19 . Memory (MB): peak = 929.828 ; gain = 0.000
+exit
+INFO: [Common 17-206] Exiting xsim at Sun Dec 20 01:48:52 2026...

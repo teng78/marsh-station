@@ -1,0 +1,32 @@
+#-----------------------------------------------------------
+# xsim v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Sun Dec 20 01:55:37 2026
+# Process ID: 39416
+# Current directory: out/sim_policy12
+# Command line: xsim.exe -mode tcl -source {xsim.dir/policy12/xsim_script.tcl}
+# Log file: out/sim_policy12/xsim.log
+# Journal file: out/sim_policy12\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/policy12/xsim_script.tcl
+# xsim {policy12} -autoloadwcfg -runall
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+run -all
+DENY 80000000 write=1
+DENY 80200000 write=1
+DENY 80400000 write=0
+DENY 8040f000 write=1
+DENY 80800000 write=0
+DENY 80900000 write=1
+DENY 80a00000 write=1
+DENY 80a08000 write=1
+DENY 80a4f000 write=1
+DENY 80fff000 write=1
+DENY 88000000 write=0
+DENY fffff000 write=1
+PASS R1 sealed permissions, QSPI deny, RRESP/BRESP faults, reset, uncached assets
+$finish called at time : 182663028 ps : File "sim/policy.sv" Line 126
+exit
+INFO: [Common 17-206] Exiting xsim at Sun Dec 20 01:55:46 2026...

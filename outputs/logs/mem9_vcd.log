@@ -1,0 +1,53 @@
+#-----------------------------------------------------------
+# xsim v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Fri Dec 25 16:32:27 2026
+# Process ID: 36776
+# Current directory: .
+# Command line: xsim.exe -mode tcl -source {xsim.dir/memsim/xsim_script.tcl}
+# Log file: ./xsim.log
+# Journal file: .\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/memsim/xsim_script.tcl
+# xsim {memsim} -autoloadwcfg -tclbatch {bus.tcl}
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source bus.tcl
+## open_vcd bus.vcd
+## set b [get_objects /mem9_tb/bu/dut/*]
+## puts "BUS_SIGNALS [llength $b]"
+BUS_SIGNALS 57
+## if {[llength $b]>0} { log_vcd $b }
+## set c [get_objects /mem9_tb/ca/*]
+## puts "CACHE_SIGNALS [llength $c]"
+CACHE_SIGNALS 60
+## if {[llength $c]>0} { log_vcd $c }
+INFO: HDL object /mem9_tb/ca/cy is an unpacked array. VCD does not support unpacked array type according to IEEE LRM 1800-2009, section21.7.5.
+INFO: HDL object /mem9_tb/ca/cd is an unpacked array. VCD does not support unpacked array type according to IEEE LRM 1800-2009, section21.7.5.
+INFO: HDL object /mem9_tb/ca/ih is an unpacked array. VCD does not support unpacked array type according to IEEE LRM 1800-2009, section21.7.5.
+INFO: HDL object /mem9_tb/ca/im is an unpacked array. VCD does not support unpacked array type according to IEEE LRM 1800-2009, section21.7.5.
+INFO: HDL object /mem9_tb/ca/dh is an unpacked array. VCD does not support unpacked array type according to IEEE LRM 1800-2009, section21.7.5.
+INFO: HDL object /mem9_tb/ca/dm is an unpacked array. VCD does not support unpacked array type according to IEEE LRM 1800-2009, section21.7.5.
+INFO: HDL object /mem9_tb/ca/uc is an unpacked array. VCD does not support unpacked array type according to IEEE LRM 1800-2009, section21.7.5.
+INFO: HDL object /mem9_tb/ca/st is an unpacked array. VCD does not support unpacked array type according to IEEE LRM 1800-2009, section21.7.5.
+INFO: HDL object /mem9_tb/ca/fe is an unpacked array. VCD does not support unpacked array type according to IEEE LRM 1800-2009, section21.7.5.
+INFO: HDL object /mem9_tb/ca/ram is an unpacked array. VCD does not support unpacked array type according to IEEE LRM 1800-2009, section21.7.5.
+INFO: HDL object /mem9_tb/ca/mirror is an unpacked array. VCD does not support unpacked array type according to IEEE LRM 1800-2009, section21.7.5.
+INFO: HDL object /mem9_tb/ca/resident is an unpacked array. VCD does not support unpacked array type according to IEEE LRM 1800-2009, section21.7.5.
+INFO: HDL object /mem9_tb/ca/lanes is an unpacked array. VCD does not support unpacked array type according to IEEE LRM 1800-2009, section21.7.5.
+## run 5 us
+## close_vcd
+## run all
+CACHE enable=0 requests=512 I_hit=0 I_miss=0 D_hit=0 D_miss=0 bypass=447 stores=65 merge=0 fence=6
+CACHE enable=0 stalls_down=928 stalls_incoming=878 stalls_cpu=922 errors=14 early=0 missing=0 miss_words=0/0/0/0
+BUS complete=3044 read=1574 write=1447 DECERR=23 injected_RESP=160 lengths=1..16
+BUS persistent=400/400/400 mixed_masks=000000fe total_grants=1005/1018/1021 AW_first=465 W_first=487 same=495
+BUS stalls_AW_W_AR=4013 stalls_B=1347 stalls_R=9108 stalls_out=13369 gaps_R=2497 R_replacements=10366
+BUS sticky faults timeout=6 calibration=2 BID=1 RID_RLAST=6 recovery=PASS
+CACHE enable=1 requests=12416 I_hit=210 I_miss=1151 D_hit=3195 D_miss=2602 bypass=3568 stores=1690 merge=335 fence=74
+CACHE enable=1 stalls_down=17248 stalls_incoming=41251 stalls_cpu=19121 errors=72 early=6 missing=2 miss_words=974/925/931/923
+PASS MEM9 independent cache and AXI fabric scoreboards
+$finish called at time : 1495130 ns : File "sim/mem9_bus.sv" Line 379
+## quit
+INFO: [Common 17-206] Exiting xsim at Fri Dec 25 16:32:32 2026...

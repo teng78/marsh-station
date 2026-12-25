@@ -1,0 +1,21 @@
+#-----------------------------------------------------------
+# xsim v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Sun Dec 20 01:50:22 2026
+# Process ID: 36808
+# Current directory: out/sim_bounds12
+# Command line: xsim.exe -mode tcl -source {xsim.dir/bounds12/xsim_script.tcl}
+# Log file: out/sim_bounds12/xsim.log
+# Journal file: out/sim_bounds12\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/bounds12/xsim_script.tcl
+# xsim {bounds12} -autoloadwcfg -runall
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+run -all
+PASS R2 native VGA matched      480000 pixels reads=       4200 peak=  206. VBlank, 4k, isolated RRESP / RLAST / underrun
+$finish called at time : 6357670 ns : File "sim/bounds.sv" Line 74
+run: Time (s): cpu = 00:00:02 ; elapsed = 00:00:05 . Memory (MB): peak = 924.781 ; gain = 0.000
+exit
+INFO: [Common 17-206] Exiting xsim at Sun Dec 20 01:50:34 2026...

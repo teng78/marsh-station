@@ -1,0 +1,36 @@
+# Vivado and local development files
+.Xil/
+*.jou
+*.pb
+*.wdb
+*.xpr
+*.dcp
+*.cache/
+*.runs/
+xsim.dir/
+*.log
+!outputs/**/*.log
+!app/storage/evidence/*.log
+*.str
+usage_statistics_webtalk.*
+__pycache__/
+*.pyc
+.env
+.env.*
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Regenerable runs, IP products and hardware sessions
+/out/*
+!/out/ip/
+!/out/r12b/
+/out/ip/h1.gen/
+/out/ip/.Xil/
+/viewer/session_*
+/viewer/sram_*
+/viewer/*.log
+/screenshots/
+*.zip
+*.7z

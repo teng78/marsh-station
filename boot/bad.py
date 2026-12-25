@@ -1,0 +1,35 @@
+from image import *
+import subprocess
+def check(n,b,code):
+    Path('boot/test.img').write_bytes(b)
+    rc=subprocess.run(['boot/parser','boot/test.img']).returncode
+    assert rc==code,(n,rc,code)
+    print('PASS',n,rc)
+base=Path('boot/image.bin').read_bytes()
+check('normal',base,0)
+check('short',base[:255],1)
+check('truncated',base[:-1],2)
+check('corrupt payload',base[:-1]+bytes([base[-1]^1]),13)
+def test(n,off,val,code,fix=True):
+    b=bytearray(base);struct.pack_into('<I',b,off,val)
+    if fix:
+        struct.pack_into('<I',b,24,0)
+        struct.pack_into('<I',b,24,zlib.crc32(b[:256]))
+    check(n,b,code)
+test('magic',0,0,1)
+test('version',4,2,1)
+test('count',8,8,2)
+test('header crc',24,0,3,False)
+test('overflow',40,0xfffffff0,4)
+test('misaligned',36,0x80000004,4)
+test('file overlap',64,256,4)
+test('stack',68,0x803f0000,6)
+test('reserved',68,0x81000000,6)
+test('framebuffer',68,0x80800000,6)
+check('entry into BSS',make([(0x80000000,b'X',1024,5)],1,0x800003f0),10)
+test('entry in data',16,0x80200000,10)
+test('W+X',48,7,8)
+dup=make([(0x80000000,b'x',32,5),(0x80000010,b'y',16,5)],1)
+check('address overlap',dup,9)
+check('end wrap',make([(0xfffffff0,b'x',32,5)],1),5)
+check('asset',make([(0x80000000,b'x',32,5),(0x80a00000,b'y',16,4)],1),0)

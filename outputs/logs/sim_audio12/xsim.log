@@ -1,0 +1,23 @@
+#-----------------------------------------------------------
+# xsim v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Sun Dec 20 01:51:15 2026
+# Process ID: 35212
+# Current directory: out/sim_audio12
+# Command line: xsim.exe -mode tcl -source {xsim.dir/audio12/xsim_script.tcl}
+# Log file: out/sim_audio12/xsim.log
+# Journal file: out/sim_audio12\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/audio12/xsim_script.tcl
+# xsim {audio12} -autoloadwcfg -runall
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+run -all
+WIN checks      299433 fifo low= 235 high= 512 bytes=    150272 under=    0 loop=  1
+LOSS checks      325533 low= 235 high= 512 bytes=     13312 under=    0
+PASS R2 PCM bit comparison, stop while response outstanding, pause, restart, loop and fade
+$finish called at time : 7826058 ns : File "sim/audio.sv" Line 57
+run: Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 925.656 ; gain = 0.000
+exit
+INFO: [Common 17-206] Exiting xsim at Sun Dec 20 01:51:30 2026...

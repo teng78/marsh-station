@@ -1,0 +1,22 @@
+#-----------------------------------------------------------
+# xsim v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Sun Dec 20 01:53:19 2026
+# Process ID: 36688
+# Current directory: out/sim_concurrent12
+# Command line: xsim.exe -mode tcl -source {xsim.dir/concurrent12/xsim_script.tcl}
+# Log file: out/sim_concurrent12/xsim.log
+# Journal file: out/sim_concurrent12\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/concurrent12/xsim_script.tcl
+# xsim {concurrent12} -autoloadwcfg -runall
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+run -all
+active clocks=     546362 samples= 27318 fifo= 254/ 512 writes=     60000
+PASS R2 concurrent 480000 px, peak=  544617 cycles, atlas bursts=         84 audio bytes=     14080 samples= 27318 low/high= 254/ 512 starved=    0
+$finish called at time : 1093006 ns : File "sim/concurrent.sv" Line 71
+run: Time (s): cpu = 00:00:02 ; elapsed = 00:00:12 . Memory (MB): peak = 924.848 ; gain = 0.000
+exit
+INFO: [Common 17-206] Exiting xsim at Sun Dec 20 01:53:38 2026...

@@ -1,0 +1,20 @@
+#-----------------------------------------------------------
+# xsim v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Sun Dec 20 01:51:47 2026
+# Process ID: 10008
+# Current directory: out/sim_volume12
+# Command line: xsim.exe -mode tcl -source {xsim.dir/volume12/xsim_script.tcl}
+# Log file: out/sim_volume12/xsim.log
+# Journal file: out/sim_volume12\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/volume12/xsim_script.tcl
+# xsim {volume12} -autoloadwcfg -runall
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+run -all
+PASS 5 master levels, 5400 PCM duty and audio-enable checks, negative=1780 positive=1886
+$finish called at time : 1080660 ns : File "sim/volume.sv" Line 42
+exit
+INFO: [Common 17-206] Exiting xsim at Sun Dec 20 01:51:54 2026...

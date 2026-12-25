@@ -1,0 +1,159 @@
+{
+  "steps": [
+    {
+      "stage": 1,
+      "name": "intro",
+      "start_ms": 81.378,
+      "visible_ms": 6452.72,
+      "frames": 393,
+      "sample": 325
+    },
+    {
+      "stage": 2,
+      "name": "cpu",
+      "start_ms": 6578.335,
+      "visible_ms": 6961.71,
+      "frames": 211,
+      "sample": 569
+    },
+    {
+      "stage": 3,
+      "name": "terminal",
+      "start_ms": 13572.768,
+      "visible_ms": 16181.31,
+      "frames": 975,
+      "sample": 1407
+    },
+    {
+      "stage": 4,
+      "name": "files",
+      "start_ms": 29755.344,
+      "visible_ms": 8971.59,
+      "frames": 544,
+      "sample": 2029
+    },
+    {
+      "stage": 5,
+      "name": "editor",
+      "start_ms": 38761.013,
+      "visible_ms": 8983.97,
+      "frames": 544,
+      "sample": 2573
+    },
+    {
+      "stage": 6,
+      "name": "calculator",
+      "start_ms": 47783.049,
+      "visible_ms": 7491.99,
+      "frames": 454,
+      "sample": 3043
+    },
+    {
+      "stage": 7,
+      "name": "lab",
+      "start_ms": 55321.118,
+      "visible_ms": 4964.32,
+      "frames": 270,
+      "sample": 3346
+    },
+    {
+      "stage": 8,
+      "name": "sort",
+      "start_ms": 60334.461,
+      "visible_ms": 8946.9,
+      "frames": 542,
+      "sample": 3839
+    },
+    {
+      "stage": 9,
+      "name": "fib",
+      "start_ms": 69363.471,
+      "visible_ms": 6908.63,
+      "frames": 422,
+      "sample": 4283
+    },
+    {
+      "stage": 10,
+      "name": "hello",
+      "start_ms": 76295.746,
+      "visible_ms": 7008.93,
+      "frames": 424,
+      "sample": 4706
+    },
+    {
+      "stage": 11,
+      "name": "fire",
+      "start_ms": 83350.756,
+      "visible_ms": 7002.87,
+      "frames": 237,
+      "sample": 4977
+    },
+    {
+      "stage": 12,
+      "name": "water",
+      "start_ms": 90398.728,
+      "visible_ms": 6967.87,
+      "frames": 239,
+      "sample": 5215
+    },
+    {
+      "stage": 13,
+      "name": "stars",
+      "start_ms": 97391.189,
+      "visible_ms": 6992.39,
+      "frames": 423,
+      "sample": 5605
+    },
+    {
+      "stage": 14,
+      "name": "classic",
+      "start_ms": 104410.102,
+      "visible_ms": 11009.29,
+      "frames": 333,
+      "sample": 5955
+    },
+    {
+      "stage": 15,
+      "name": "settings",
+      "start_ms": 115454.215,
+      "visible_ms": 8965.81,
+      "frames": 543,
+      "sample": 6460
+    },
+    {
+      "stage": 16,
+      "name": "gallery",
+      "start_ms": 124461.083,
+      "visible_ms": 11939.22,
+      "frames": 723,
+      "sample": 7150
+    },
+    {
+      "stage": 17,
+      "name": "game",
+      "start_ms": 136429.007,
+      "visible_ms": 16026.94,
+      "frames": 967,
+      "sample": 8073
+    },
+    {
+      "stage": 18,
+      "name": "monitor",
+      "start_ms": 152474.154,
+      "visible_ms": 12600.11,
+      "frames": 762,
+      "sample": 8872
+    }
+  ],
+  "elapsed_ms": 165042.87,
+  "packets": 9091,
+  "peak_commands": 208,
+  "shots": 10,
+  "kills": 8,
+  "reloading_frames": 84,
+  "crc_errors": 0,
+  "extra_reads": 0,
+  "aggregate_sha256": "a92195736c381b550f1e561d8a52a5a10aab4a85617b7bcf4d2abd27b38d64e9",
+  "mean_fps": 54.64,
+  "max_gap_ms": 96.4
+}

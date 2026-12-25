@@ -1,0 +1,38 @@
+{
+  "sort.c": {
+    "source": "lab_model.h",
+    "symbol": "bubble",
+    "bytes": 576,
+    "sha256": "a40b9490c71a72f0072871c758c184283c72870d20244485df27504031241bcf"
+  },
+  "fib.c": {
+    "source": "lab_steps.h",
+    "symbol": "fib_step",
+    "bytes": 555,
+    "sha256": "42f910eef0a0d5a1096c6549ba9657e09b92e61acb40581d4d00f84d6ad31be6"
+  },
+  "hello.c": {
+    "source": "hello.c",
+    "symbol": "hello",
+    "bytes": 561,
+    "sha256": "36710a5a222c8227266852fd0751c633b17994adc02eafa89fb9a0a70b5f3720"
+  },
+  "fire.c": {
+    "source": "lab_model.h",
+    "symbol": "fire_step",
+    "bytes": 1828,
+    "sha256": "2be9e467d26a113abdacfca5e58b5b535f8b4c4d47f5dacd361d485483df6b6f"
+  },
+  "water.c": {
+    "source": "lab_model.h",
+    "symbol": "water_step",
+    "bytes": 1032,
+    "sha256": "2b69869a2aeb500b2c040ab88f8282542d5de7d1386232399eae10d6494297d5"
+  },
+  "stars.c": {
+    "source": "lab_model.h",
+    "symbol": "starlight",
+    "bytes": 953,
+    "sha256": "f3a2e98032bb23ac1a8f9e9fcda2fae5e38278a689f2e29bf17c7f22a2bd03b9"
+  }
+}

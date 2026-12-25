@@ -1,0 +1,2 @@
+set_property -dict { PACKAGE_PIN A11 IOSTANDARD LVCMOS33 DRIVE 4 SLEW SLOW } [get_ports AUD_PWM]
+set_property -dict { PACKAGE_PIN D12 IOSTANDARD LVCMOS33 DRIVE 4 SLEW SLOW } [get_ports AUD_SD]

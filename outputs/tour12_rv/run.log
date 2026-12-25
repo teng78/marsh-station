@@ -1,0 +1,18 @@
+Real RV32I RTL + linked HX31 sections, ideal RAM, synthetic clocks/metrics/GPU busy/audio countdown and input registers. No board timing claim.
+PASS BTNU_full duration=165129 synthetic ms, exit=0 ms fire=126 water=85 stars=168 shots=10 hits=10 kills=8 reloads=1 charts=7 launched=0
+PASS T_game_escape duration=142164 synthetic ms, exit=28 ms fire=126 water=85 stars=168 shots=2 hits=2 kills=2 reloads=1 charts=0 launched=0
+PASS L_wrap_BTNU duration=166189 synthetic ms, exit=44 ms fire=126 water=85 stars=168 shots=10 hits=10 kills=8 reloads=1 charts=7 launched=0
+PASS t_cpu_escape duration=7878 synthetic ms, exit=30 ms fire=0 water=0 stars=0 shots=0 hits=0 kills=0 reloads=0 charts=0 launched=0
+PASS mouse_right duration=584 synthetic ms, exit=35 ms fire=0 water=0 stars=0 shots=0 hits=0 kills=0 reloads=0 charts=0 launched=0
+PASS Files duration=2360 synthetic ms, exit=0 ms fire=0 water=0 stars=0 shots=0 hits=0 kills=0 reloads=0 charts=0 launched=6
+PASS Terminal duration=1648 synthetic ms, exit=0 ms fire=0 water=0 stars=0 shots=0 hits=0 kills=0 reloads=0 charts=0 launched=6
+PASS 18 stages, complete tour + loop rollover + ASCII and Set2 ESC + BTNU wrap and cancel + mouse launch and cancel.
+PASS Files source and six labs, Terminal six labs + game, ESC restores original shell state and cwd, RAM-only Flash failure simulated. Submissions=11340 peak=208 private_calls=28 main_low_nonzero_or_partial=803ff70c private_low_nonzero_or_partial=80214e3c. TCM, stack guards, owner STORE PCs, shell pool, no Flash during tour OK.
+boot/image.bin: OK
+out/app/code.bin: OK
+out/app/data.bin: OK
+out/app/main.nm: OK
+generated/stores.vh: OK
+rtl/rv32_core.v: OK
+sim/tour12_rv.cpp: OK
+scripts/tour12_rv.sh: OK

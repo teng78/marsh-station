@@ -1,0 +1,26 @@
+#-----------------------------------------------------------
+# xsim v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Sun Dec 20 01:53:54 2026
+# Process ID: 38304
+# Current directory: out/sim_hid12
+# Command line: xsim.exe -mode tcl -source {xsim.dir/hid12/xsim_script.tcl}
+# Log file: out/sim_hid12/xsim.log
+# Journal file: out/sim_hid12\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/hid12/xsim_script.tcl
+# xsim {hid12} -autoloadwcfg -runall
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+run -all
+wire ACK ff
+wire ACK f6
+wire ACK f4
+wire ACK eb
+wire ACK ff
+wire ACK f4
+PASS R1-B open drain sign -256 saturation 125Hz BAT ACK EB disconnect quiet reset Set2
+$finish called at time : 39237620 ns : File "sim/hid.sv" Line 64
+exit
+INFO: [Common 17-206] Exiting xsim at Sun Dec 20 01:54:05 2026...

@@ -1,0 +1,128 @@
+{
+  "tcm_used": 19328,
+  "segments": {
+    "code": {
+      "start": "0x80000000",
+      "last": "0x800199ff",
+      "size": 104960
+    },
+    "rodata": {
+      "start": "0x80200000",
+      "last": "0x80202bef",
+      "size": 11248
+    },
+    "reload": {
+      "start": "0x80ab0000",
+      "last": "0x80ab1fff",
+      "size": 8192
+    },
+    "score": {
+      "start": "0x80a80000",
+      "last": "0x80aa7aff",
+      "size": 162560
+    },
+    "sprites": {
+      "start": "0x80a00000",
+      "last": "0x80a5dfff",
+      "size": 385024
+    },
+    "overlay": {
+      "start": "0x80204000",
+      "last": "0x8020a537",
+      "size": 25912
+    },
+    "demo_stack": {
+      "start": "0x80213fc0",
+      "last": "0x80214fff",
+      "size": 4160
+    },
+    "guard": {
+      "start": "0x803fbf00",
+      "last": "0x803fbfff",
+      "size": 256
+    },
+    "stack": {
+      "start": "0x803fc000",
+      "last": "0x803fffff",
+      "size": 16384
+    },
+    "pool": {
+      "start": "0x80400000",
+      "last": "0x8040ffff",
+      "size": 65536
+    },
+    "game_state": {
+      "start": "0x80218000",
+      "last": "0x80218cef",
+      "size": 3312
+    },
+    "vfs": {
+      "start": "0x80216000",
+      "last": "0x8021606b",
+      "size": 108
+    },
+    "classic": {
+      "start": "0x80210000",
+      "last": "0x8021000f",
+      "size": 16
+    },
+    "FB0": {
+      "start": "0x80800000",
+      "last": "0x808fffff",
+      "size": 1048576
+    },
+    "FB1": {
+      "start": "0x80900000",
+      "last": "0x809fffff",
+      "size": 1048576
+    },
+    "prefs": {
+      "start": "0x81000000",
+      "last": "0x81000fff",
+      "size": 4096
+    },
+    "nodes": {
+      "start": "0x81001000",
+      "last": "0x81001fff",
+      "size": 4096
+    },
+    "scratch": {
+      "start": "0x81002000",
+      "last": "0x81002fff",
+      "size": 4096
+    },
+    "workspace": {
+      "start": "0x81010000",
+      "last": "0x8104ffff",
+      "size": 262144
+    },
+    "ddr_probe": {
+      "start": "0x81060000",
+      "last": "0x81060003",
+      "size": 4
+    }
+  },
+  "overlay_bytes": {
+    "desktop": 0,
+    "demo": 0,
+    "shell": 25912
+  },
+  "physical": 134217728,
+  "mapped": 134217728,
+  "user_bytes": 117440512,
+  "user_free_tail": 117043200,
+  "outside_aperture": 0,
+  "asset_free": 5735680,
+  "asset_contiguous_tail": 5562368,
+  "per_page_slack": 88576,
+  "rom_prefix_address_headroom": 6416,
+  "max_list": 234,
+  "max_texture_bytes": 32256,
+  "page_bytes": 960000,
+  "stride": 1600,
+  "format": "aux+RGB little endian, R:G:B=4:4:4",
+  "pixel_Hz": 40000000,
+  "vga_read_Bs": 57903879.55993052,
+  "frame_write_Bs_30": 28800000,
+  "overruns_rejected": 3
+}

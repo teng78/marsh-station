@@ -1,0 +1,23 @@
+#-----------------------------------------------------------
+# xsim v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Sun Dec 20 01:39:55 2026
+# Process ID: 39852
+# Current directory: out/sim_button12
+# Command line: xsim.exe -mode tcl -source {xsim.dir/button12/xsim_script.tcl}
+# Log file: out/sim_button12/xsim.log
+# Journal file: out/sim_button12\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/button12/xsim_script.tcl
+# xsim {button12} -autoloadwcfg -runall
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+run -all
+R5 Desktop PC=80016130
+R12 BTNU accepted PC=800175e0 LED=0b00
+PASS R12 physical BTNU pin through 20ms debounce, MMIO and CPU: start, hold, release, cancel, desktop PC=80016448 LED=0340
+$finish called at time : 190058660 ns : File "sim/button.sv" Line 150
+run: Time (s): cpu = 00:00:06 ; elapsed = 00:21:27 . Memory (MB): peak = 930.723 ; gain = 0.000
+exit
+INFO: [Common 17-206] Exiting xsim at Sun Dec 20 02:01:29 2026...

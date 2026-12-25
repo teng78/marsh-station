@@ -1,0 +1,1023 @@
+[
+ {
+  "frame": 0,
+  "source": 0,
+  "old": [
+   16,
+   16
+  ],
+  "original": "96fb89872995d2328fa53ad95ecad9536fd2156d91c63274fd567ab0f494412c",
+  "name": "wing",
+  "width": 64,
+  "height": 64,
+  "pitch": 64,
+  "bytes": 4096,
+  "address": "0x80a00000",
+  "sha256": "f1260535e3ea370920c80680d58d4faf2031782ab6d0ce69b98ed5cce2ffb5fa",
+  "anchor": [
+   32,
+   32
+  ],
+  "detail": null
+ },
+ {
+  "frame": 1,
+  "source": 0,
+  "old": [
+   16,
+   16
+  ],
+  "original": "96fb89872995d2328fa53ad95ecad9536fd2156d91c63274fd567ab0f494412c",
+  "name": "wing",
+  "width": 64,
+  "height": 64,
+  "pitch": 64,
+  "bytes": 4096,
+  "address": "0x80a02000",
+  "sha256": "6112d7ca47723a4e3e076a938c73c1f083ee16925877ae912ebe52cc8d2ee1d0",
+  "anchor": [
+   32,
+   32
+  ],
+  "detail": null
+ },
+ {
+  "frame": 2,
+  "source": 0,
+  "old": [
+   16,
+   16
+  ],
+  "original": "96fb89872995d2328fa53ad95ecad9536fd2156d91c63274fd567ab0f494412c",
+  "name": "wing",
+  "width": 64,
+  "height": 64,
+  "pitch": 64,
+  "bytes": 4096,
+  "address": "0x80a04000",
+  "sha256": "b1301075783dd3a7af2954db8ba664ee7e8728368714183c420ae004c4aad012",
+  "anchor": [
+   32,
+   32
+  ],
+  "detail": null
+ },
+ {
+  "frame": 3,
+  "source": 1,
+  "old": [
+   16,
+   16
+  ],
+  "original": "50b7ccea07bc5cd346aa32e877a0b0638b4c34b4b7dee88bb5a4d600bf20d48e",
+  "name": "wing",
+  "width": 64,
+  "height": 64,
+  "pitch": 64,
+  "bytes": 4096,
+  "address": "0x80a06000",
+  "sha256": "0a5a26bebfd382515c5e2c07fee335af75b38c6afae0b35869fb02deb23d3dbf",
+  "anchor": [
+   32,
+   32
+  ],
+  "detail": null
+ },
+ {
+  "frame": 4,
+  "source": 1,
+  "old": [
+   16,
+   16
+  ],
+  "original": "50b7ccea07bc5cd346aa32e877a0b0638b4c34b4b7dee88bb5a4d600bf20d48e",
+  "name": "wing",
+  "width": 64,
+  "height": 64,
+  "pitch": 64,
+  "bytes": 4096,
+  "address": "0x80a08000",
+  "sha256": "c3f5cb4d4a8753f1aab1d62329f6abff8d9e3760cd874baac3aeb281cabdba19",
+  "anchor": [
+   32,
+   32
+  ],
+  "detail": null
+ },
+ {
+  "frame": 5,
+  "source": 1,
+  "old": [
+   16,
+   16
+  ],
+  "original": "50b7ccea07bc5cd346aa32e877a0b0638b4c34b4b7dee88bb5a4d600bf20d48e",
+  "name": "wing",
+  "width": 64,
+  "height": 64,
+  "pitch": 64,
+  "bytes": 4096,
+  "address": "0x80a0a000",
+  "sha256": "18a8a71c1b9445455d957707fa6db4fe8af816685d6d151a42b1c61d20b68abf",
+  "anchor": [
+   32,
+   32
+  ],
+  "detail": null
+ },
+ {
+  "frame": 6,
+  "source": 0,
+  "old": [
+   16,
+   16
+  ],
+  "original": "96fb89872995d2328fa53ad95ecad9536fd2156d91c63274fd567ab0f494412c",
+  "name": "wing",
+  "width": 64,
+  "height": 64,
+  "pitch": 64,
+  "bytes": 4096,
+  "address": "0x80a0c000",
+  "sha256": "4147a557e20a79508d72cd911ebe65c3c8f9bd6e3a4d4fd043056e715647e4da",
+  "anchor": [
+   32,
+   32
+  ],
+  "detail": null
+ },
+ {
+  "frame": 7,
+  "source": 0,
+  "old": [
+   16,
+   16
+  ],
+  "original": "96fb89872995d2328fa53ad95ecad9536fd2156d91c63274fd567ab0f494412c",
+  "name": "wing",
+  "width": 64,
+  "height": 64,
+  "pitch": 64,
+  "bytes": 4096,
+  "address": "0x80a0e000",
+  "sha256": "d48b2e093befcf9b2dea2ca722625e94ba53a39cbddddeec40964f3c95cba018",
+  "anchor": [
+   32,
+   32
+  ],
+  "detail": null
+ },
+ {
+  "frame": 8,
+  "source": 0,
+  "old": [
+   16,
+   16
+  ],
+  "original": "96fb89872995d2328fa53ad95ecad9536fd2156d91c63274fd567ab0f494412c",
+  "name": "glide",
+  "width": 64,
+  "height": 64,
+  "pitch": 64,
+  "bytes": 4096,
+  "address": "0x80a10000",
+  "sha256": "0c3b15f2a8e38bf397e2d5d8130c5e6ee0f4e3e6a6af8718486529c2c62cea5f",
+  "anchor": [
+   32,
+   32
+  ],
+  "detail": null
+ },
+ {
+  "frame": 9,
+  "source": 2,
+  "old": [
+   16,
+   16
+  ],
+  "original": "1a7b60306a6aa8a2958eaf1af24bb313539e3010da4a8005f7e24d0c101c8a54",
+  "name": "fall",
+  "width": 64,
+  "height": 64,
+  "pitch": 64,
+  "bytes": 4096,
+  "address": "0x80a12000",
+  "sha256": "a3195ef7a31102efec13bc0d5e29ccbc81c48feab02801038bb9a838a80f142c",
+  "anchor": [
+   32,
+   32
+  ],
+  "detail": null
+ },
+ {
+  "frame": 10,
+  "source": 9,
+  "old": [
+   32,
+   20
+  ],
+  "original": "a12f8583c56fe5d4f96bcf7e562cecfd054b124c22639e35b73702716285fab7",
+  "name": "AK idle",
+  "width": 64,
+  "height": 40,
+  "pitch": 64,
+  "bytes": 2560,
+  "address": "0x80a14000",
+  "sha256": "0982ba2c153de5bc02f6d25077e778fe6182562bcf8df0e6e21597eb8be1c51e",
+  "anchor": [
+   13,
+   3
+  ],
+  "detail": {
+   "eject": [
+    34,
+    18
+   ]
+  }
+ },
+ {
+  "frame": 11,
+  "source": 9,
+  "old": [
+   32,
+   20
+  ],
+  "original": "a12f8583c56fe5d4f96bcf7e562cecfd054b124c22639e35b73702716285fab7",
+  "name": "AK bolt",
+  "width": 64,
+  "height": 40,
+  "pitch": 64,
+  "bytes": 2560,
+  "address": "0x80a16000",
+  "sha256": "6187e6b1fc6f09930679d201e76eeb69e71f8b8136d3b8f0225f1257f96a99a1",
+  "anchor": [
+   13,
+   3
+  ],
+  "detail": {
+   "eject": [
+    34,
+    18
+   ]
+  }
+ },
+ {
+  "frame": 12,
+  "source": 17,
+  "old": [
+   32,
+   20
+  ],
+  "original": "20539ab9af27a0c1e650baf080e4583ff113048052aedcf69b3749af3556e7cf",
+  "name": "AK reload 00",
+  "width": 64,
+  "height": 40,
+  "pitch": 64,
+  "bytes": 2560,
+  "address": "0x80a18000",
+  "sha256": "45c65003daff18f9f6dc1af51f5b1bd75c4922cae6b5cd23115ba57fccd2e3f6",
+  "anchor": [
+   32,
+   39
+  ],
+  "detail": null
+ },
+ {
+  "frame": 13,
+  "source": 21,
+  "old": [
+   32,
+   20
+  ],
+  "original": "3617e45cebab1f4e0f00e7fd3b97be316b140dd3e1e69628e7da48bbcc55078e",
+  "name": "AK reload 01",
+  "width": 64,
+  "height": 40,
+  "pitch": 64,
+  "bytes": 2560,
+  "address": "0x80a1a000",
+  "sha256": "db9b77888655a0c6faf4fa3cccf8b296d81b2b45f2f81c448c5c59d326db5c1c",
+  "anchor": [
+   32,
+   39
+  ],
+  "detail": null
+ },
+ {
+  "frame": 14,
+  "source": 25,
+  "old": [
+   32,
+   20
+  ],
+  "original": "c417d4a4ba5ccca0b417711e9c9e1d58e979e9c1b304fa115f218d5e6a08da76",
+  "name": "AK reload 02",
+  "width": 64,
+  "height": 40,
+  "pitch": 64,
+  "bytes": 2560,
+  "address": "0x80a1c000",
+  "sha256": "627f235adff6251c8daf2cb6483ee34ecbfab0c659b06b56e3e8a5945f3a342b",
+  "anchor": [
+   32,
+   39
+  ],
+  "detail": null
+ },
+ {
+  "frame": 15,
+  "source": 29,
+  "old": [
+   32,
+   20
+  ],
+  "original": "cb947c4edeb11eb8bed581dc955df8196208896997483906f04e2ad3639f7e46",
+  "name": "AK reload 03",
+  "width": 64,
+  "height": 40,
+  "pitch": 64,
+  "bytes": 2560,
+  "address": "0x80a1e000",
+  "sha256": "4fabc5c38687ad5a6b8e5de2e5620e7d77e31c30368e56235fbf246379b36ae8",
+  "anchor": [
+   32,
+   39
+  ],
+  "detail": null
+ },
+ {
+  "frame": 16,
+  "source": 33,
+  "old": [
+   32,
+   20
+  ],
+  "original": "3f17a7977bfca845ad96fe75dfd03ca77801d0f69eeec4b00748225629326287",
+  "name": "AK reload 04",
+  "width": 64,
+  "height": 40,
+  "pitch": 64,
+  "bytes": 2560,
+  "address": "0x80a20000",
+  "sha256": "237e7558555c90fbc7f6c6725f519b2bd5e132124964421fb9e2c6d1cb3f5775",
+  "anchor": [
+   32,
+   39
+  ],
+  "detail": null
+ },
+ {
+  "frame": 17,
+  "source": 37,
+  "old": [
+   32,
+   20
+  ],
+  "original": "ed9d8dfed204c1ead7f50d66363c44c9685ccf379a6506daeffb2089e6817458",
+  "name": "AK reload 05",
+  "width": 64,
+  "height": 40,
+  "pitch": 64,
+  "bytes": 2560,
+  "address": "0x80a22000",
+  "sha256": "d5c11fa50280091dedc6d496570d3763f6ca6ff11328cba1d46f16c1e75221f0",
+  "anchor": [
+   32,
+   39
+  ],
+  "detail": null
+ },
+ {
+  "frame": 18,
+  "source": 41,
+  "old": [
+   32,
+   20
+  ],
+  "original": "023320ace2fcaea0e5c2c6b9b5537552f4c185b631941a4defa555a03b4d460b",
+  "name": "AK reload 06",
+  "width": 64,
+  "height": 40,
+  "pitch": 64,
+  "bytes": 2560,
+  "address": "0x80a24000",
+  "sha256": "bdbbe05ff8b230016097ad26e6ffb4f7cc7817cb39b37329a78dd9fcfb6668a2",
+  "anchor": [
+   32,
+   39
+  ],
+  "detail": null
+ },
+ {
+  "frame": 19,
+  "source": 45,
+  "old": [
+   32,
+   20
+  ],
+  "original": "69a18a7792408a06589334125fcfd8e4f6abe1dd5842407891add9de7dba4cd4",
+  "name": "AK reload 07",
+  "width": 64,
+  "height": 40,
+  "pitch": 64,
+  "bytes": 2560,
+  "address": "0x80a26000",
+  "sha256": "ba43c279061fe42d9f559c9859a4bcd656b025d4137475d2a3503aa24d38742b",
+  "anchor": [
+   32,
+   39
+  ],
+  "detail": null
+ },
+ {
+  "frame": 20,
+  "source": 49,
+  "old": [
+   32,
+   20
+  ],
+  "original": "e4396a27cd0ff5819478a1eae2c08aaa64d524144174d58bda708baa6beaf4a4",
+  "name": "AK reload 08",
+  "width": 64,
+  "height": 40,
+  "pitch": 64,
+  "bytes": 2560,
+  "address": "0x80a28000",
+  "sha256": "7375854252ba175fedda1f57bcf6d3d5a491aada50925036217e2cd166baa360",
+  "anchor": [
+   32,
+   39
+  ],
+  "detail": null
+ },
+ {
+  "frame": 21,
+  "source": 53,
+  "old": [
+   32,
+   20
+  ],
+  "original": "ffb1e208089bad7ad426b8f56374cfe5801f554d1b96e677edb1ae86a72ba734",
+  "name": "AK reload 09",
+  "width": 64,
+  "height": 40,
+  "pitch": 64,
+  "bytes": 2560,
+  "address": "0x80a2a000",
+  "sha256": "46716a69728a3cde938dae0da9d722ba56e9234eda86ce26ea1d889a71f6d9e6",
+  "anchor": [
+   32,
+   39
+  ],
+  "detail": null
+ },
+ {
+  "frame": 22,
+  "source": 57,
+  "old": [
+   32,
+   20
+  ],
+  "original": "1e8f5c0fb72c8146a4b1a25d54ce41748c805bfe63fcee259df4b352c29795db",
+  "name": "AK reload 10",
+  "width": 64,
+  "height": 40,
+  "pitch": 64,
+  "bytes": 2560,
+  "address": "0x80a2c000",
+  "sha256": "7bf7bcddcfdee94fd8a53ea7b5ea9a8b29a57d38165c705780f43e895001b7bc",
+  "anchor": [
+   32,
+   39
+  ],
+  "detail": null
+ },
+ {
+  "frame": 23,
+  "source": 61,
+  "old": [
+   32,
+   20
+  ],
+  "original": "1b3f72755957dada8cfa6b8b5c998a8c7f421bbbed8d7cc4ae36b9252ab32830",
+  "name": "AK reload 11",
+  "width": 64,
+  "height": 40,
+  "pitch": 64,
+  "bytes": 2560,
+  "address": "0x80a2e000",
+  "sha256": "d15d85f8e4cdedaa4555de93307637ed8eedacbb5bb833353767c3c44598cacb",
+  "anchor": [
+   32,
+   39
+  ],
+  "detail": null
+ },
+ {
+  "frame": 24,
+  "source": 65,
+  "old": [
+   32,
+   20
+  ],
+  "original": "1f576b32953f31ce67ee68886ea53e388b36c672b171c01b12b23f749f61c390",
+  "name": "AK reload 12",
+  "width": 64,
+  "height": 40,
+  "pitch": 64,
+  "bytes": 2560,
+  "address": "0x80a30000",
+  "sha256": "72904c7f9ef3edc80998cb2d12c25a0e74b3717d1d53bdaa7156e9898088e232",
+  "anchor": [
+   32,
+   39
+  ],
+  "detail": null
+ },
+ {
+  "frame": 25,
+  "source": 69,
+  "old": [
+   32,
+   20
+  ],
+  "original": "2a27f13867bcc8388dac4138edfe082e528cae6e9387dd5bc4e6d98fe2f8b3d5",
+  "name": "AK reload 13",
+  "width": 64,
+  "height": 40,
+  "pitch": 64,
+  "bytes": 2560,
+  "address": "0x80a32000",
+  "sha256": "c171a592ed79ac2ab9251e96f9dc90bdacbfaecfc2fc34f3bd38c1571bd05b31",
+  "anchor": [
+   32,
+   39
+  ],
+  "detail": null
+ },
+ {
+  "frame": 26,
+  "source": 73,
+  "old": [
+   32,
+   20
+  ],
+  "original": "41fbd27d7ec2efc4801447724467f946da91b7c1cbc70bb306ba7482338372ac",
+  "name": "AK reload 14",
+  "width": 64,
+  "height": 40,
+  "pitch": 64,
+  "bytes": 2560,
+  "address": "0x80a34000",
+  "sha256": "b4228b2b48611546f55a452b7e33254192f57cb7046cd8b45c0c902427bf21b7",
+  "anchor": [
+   32,
+   39
+  ],
+  "detail": null
+ },
+ {
+  "frame": 27,
+  "source": 77,
+  "old": [
+   32,
+   20
+  ],
+  "original": "9388130d24e49bd9c83d051c521662d9f397edede1a33dc45d92cb58931696af",
+  "name": "AK reload 15",
+  "width": 64,
+  "height": 40,
+  "pitch": 64,
+  "bytes": 2560,
+  "address": "0x80a36000",
+  "sha256": "537ca2f471105feb7bfb8ca2c2a39459dfb3ef72f53defccd3c937a43d36f068",
+  "anchor": [
+   32,
+   39
+  ],
+  "detail": null
+ },
+ {
+  "frame": 28,
+  "source": 81,
+  "old": [
+   32,
+   20
+  ],
+  "original": "6a25399d1a436886c32234af68ffd494dc4cc914e5f258f124d1c95f7c2dd484",
+  "name": "AK reload 16",
+  "width": 64,
+  "height": 40,
+  "pitch": 64,
+  "bytes": 2560,
+  "address": "0x80a38000",
+  "sha256": "5edb0c254ee0fa7c2a8ed566b6ff143cfe5ca68409d72956b7cbf08e2883b1b4",
+  "anchor": [
+   32,
+   39
+  ],
+  "detail": null
+ },
+ {
+  "frame": 29,
+  "source": 85,
+  "old": [
+   32,
+   20
+  ],
+  "original": "dfae00cf3552713feb726687afd7ea58697f48993ca05d202f465c0d04e321ec",
+  "name": "AK reload 17",
+  "width": 64,
+  "height": 40,
+  "pitch": 64,
+  "bytes": 2560,
+  "address": "0x80a3a000",
+  "sha256": "1c71e66c5f77993c8451699d7ba42208f3949dac1ed1bc4b2b7fcef2762a82ea",
+  "anchor": [
+   32,
+   39
+  ],
+  "detail": null
+ },
+ {
+  "frame": 30,
+  "source": 89,
+  "old": [
+   32,
+   20
+  ],
+  "original": "1dd95b113d0cd13bb84dc30560ae15a5f1f744634baca424fb43a9cde366e98d",
+  "name": "AK reload 18",
+  "width": 64,
+  "height": 40,
+  "pitch": 64,
+  "bytes": 2560,
+  "address": "0x80a3c000",
+  "sha256": "0112306374e533a3a13ef526d7c2d5d207931bec383eaccc7decf2e97c368a53",
+  "anchor": [
+   32,
+   39
+  ],
+  "detail": null
+ },
+ {
+  "frame": 31,
+  "source": 93,
+  "old": [
+   32,
+   20
+  ],
+  "original": "116c444a77375adb617a1ff94df605a090a527b562e796b27b05e6449ab01180",
+  "name": "AK reload 19",
+  "width": 64,
+  "height": 40,
+  "pitch": 64,
+  "bytes": 2560,
+  "address": "0x80a3e000",
+  "sha256": "011d34237a8c33c1c15c7d5abe6dff60b57371728226f8826b3144ad6216bfd5",
+  "anchor": [
+   32,
+   39
+  ],
+  "detail": null
+ },
+ {
+  "frame": 32,
+  "source": 97,
+  "old": [
+   32,
+   20
+  ],
+  "original": "673c2112b77052e50a8b218b10a7025cf6fa37354d1ba2e2381d52759ef3f49a",
+  "name": "AK reload 20",
+  "width": 64,
+  "height": 40,
+  "pitch": 64,
+  "bytes": 2560,
+  "address": "0x80a40000",
+  "sha256": "bafd0085991c3f5b63f55624b425108fd38ef65573c04791f8fdacb92cdaed5c",
+  "anchor": [
+   32,
+   39
+  ],
+  "detail": null
+ },
+ {
+  "frame": 33,
+  "source": 101,
+  "old": [
+   24,
+   48
+  ],
+  "original": "55adc7fd48ade2cf8e9792aa344ca304fa180f0dcb3925892573fb24f4d2f4ba",
+  "name": "enter",
+  "width": 48,
+  "height": 96,
+  "pitch": 64,
+  "bytes": 6144,
+  "address": "0x80a42000",
+  "sha256": "8a1762d46b43d1a3c2c14cc9dbb857d86eb5ed0b7be7ba1fea1192153642fab8",
+  "anchor": [
+   24,
+   95
+  ],
+  "detail": [
+   15,
+   9
+  ]
+ },
+ {
+  "frame": 34,
+  "source": 101,
+  "old": [
+   24,
+   48
+  ],
+  "original": "55adc7fd48ade2cf8e9792aa344ca304fa180f0dcb3925892573fb24f4d2f4ba",
+  "name": "look",
+  "width": 48,
+  "height": 96,
+  "pitch": 64,
+  "bytes": 6144,
+  "address": "0x80a44000",
+  "sha256": "ea23f81021232898df73c9c97ba6b39ca7614b858fdd2f2f9dd8b55a13fcb7d4",
+  "anchor": [
+   24,
+   95
+  ],
+  "detail": [
+   15,
+   6
+  ]
+ },
+ {
+  "frame": 35,
+  "source": 107,
+  "old": [
+   24,
+   48
+  ],
+  "original": "d93dfc025a5e421672bc49979865bcfdb0f15d01b3ebd42425e77e06315b96cf",
+  "name": "surprise",
+  "width": 48,
+  "height": 96,
+  "pitch": 64,
+  "bytes": 6144,
+  "address": "0x80a46000",
+  "sha256": "5fdc8628ca4a3a3caa489ee71bc3373cc37fdf0edf4993c4c32dc857df1de997",
+  "anchor": [
+   24,
+   95
+  ],
+  "detail": [
+   21,
+   6
+  ]
+ },
+ {
+  "frame": 36,
+  "source": 107,
+  "old": [
+   24,
+   48
+  ],
+  "original": "d93dfc025a5e421672bc49979865bcfdb0f15d01b3ebd42425e77e06315b96cf",
+  "name": "stats",
+  "width": 48,
+  "height": 96,
+  "pitch": 64,
+  "bytes": 6144,
+  "address": "0x80a48000",
+  "sha256": "32354a8f2d10d892c30aaefb6facb6781efd447b4d384d30f6561d71db759180",
+  "anchor": [
+   24,
+   95
+  ],
+  "detail": [
+   21,
+   8
+  ]
+ },
+ {
+  "frame": 37,
+  "source": 113,
+  "old": [
+   24,
+   48
+  ],
+  "original": "a0682b918a29d6dc84d133610c3e0858bf2549e7ba51073384c1a6cdca8bf7db",
+  "name": "cheer",
+  "width": 48,
+  "height": 96,
+  "pitch": 64,
+  "bytes": 6144,
+  "address": "0x80a4a000",
+  "sha256": "6fe306da01fbc4efa8b972c900d80e291248e0ab7f645eee93714fa47d4c0186",
+  "anchor": [
+   24,
+   95
+  ],
+  "detail": [
+   23,
+   8
+  ]
+ },
+ {
+  "frame": 38,
+  "source": 113,
+  "old": [
+   24,
+   48
+  ],
+  "original": "a0682b918a29d6dc84d133610c3e0858bf2549e7ba51073384c1a6cdca8bf7db",
+  "name": "wave",
+  "width": 48,
+  "height": 96,
+  "pitch": 64,
+  "bytes": 6144,
+  "address": "0x80a4c000",
+  "sha256": "6fac9a47abbd3489d30750c45cf3865ba478f2adceff9dd625ec2350c25a1f6a",
+  "anchor": [
+   24,
+   95
+  ],
+  "detail": [
+   23,
+   6
+  ]
+ },
+ {
+  "frame": 39,
+  "source": 113,
+  "old": [
+   24,
+   48
+  ],
+  "original": "a0682b918a29d6dc84d133610c3e0858bf2549e7ba51073384c1a6cdca8bf7db",
+  "name": "laugh",
+  "width": 48,
+  "height": 96,
+  "pitch": 64,
+  "bytes": 6144,
+  "address": "0x80a4e000",
+  "sha256": "438a1b26e016641cdba49bf6964e6d05c93b665896d5ee55f82035718f966bff",
+  "anchor": [
+   24,
+   95
+  ],
+  "detail": [
+   23,
+   9
+  ]
+ },
+ {
+  "frame": 40,
+  "source": 107,
+  "old": [
+   24,
+   48
+  ],
+  "original": "d93dfc025a5e421672bc49979865bcfdb0f15d01b3ebd42425e77e06315b96cf",
+  "name": "loss",
+  "width": 48,
+  "height": 96,
+  "pitch": 64,
+  "bytes": 6144,
+  "address": "0x80a50000",
+  "sha256": "d7458e67293ebd6162c115e964e4a29c0bf1e32667f08c45fd3ac4e4cb61790a",
+  "anchor": [
+   24,
+   95
+  ],
+  "detail": [
+   21,
+   9
+  ]
+ },
+ {
+  "frame": 41,
+  "source": 127,
+  "old": [
+   16,
+   16
+  ],
+  "original": "7e4495514da6668ab56a13c218e3cf248f2216e61e958cf7b24d2161028fa416",
+  "name": "S4 1",
+  "width": 64,
+  "height": 64,
+  "pitch": 64,
+  "bytes": 4096,
+  "address": "0x80a52000",
+  "sha256": "17271fbfca36e68325752e37ec47d99f2b7e0ab583cd5aeea90b1092de81d9f0",
+  "anchor": [
+   32,
+   32
+  ],
+  "detail": null
+ },
+ {
+  "frame": 42,
+  "source": 128,
+  "old": [
+   16,
+   16
+  ],
+  "original": "02a36daeba4262bd50b2e702fcfabe4eacb403fe837a370a3d3a17c6bb79098b",
+  "name": "S4 2",
+  "width": 64,
+  "height": 64,
+  "pitch": 64,
+  "bytes": 4096,
+  "address": "0x80a54000",
+  "sha256": "d35f0d364d979550c77b1bce8bf8cd4d8cfa8ceadf17fd475de4457d520eb5bd",
+  "anchor": [
+   32,
+   32
+  ],
+  "detail": null
+ },
+ {
+  "frame": 43,
+  "source": 129,
+  "old": [
+   16,
+   16
+  ],
+  "original": "648950d37ec53dfddfd563a3f11dbed84aa88694eaca411d361511fc6649fcdf",
+  "name": "S4 3",
+  "width": 64,
+  "height": 64,
+  "pitch": 64,
+  "bytes": 4096,
+  "address": "0x80a56000",
+  "sha256": "61e9bb1af86b3808b1f91103192175e459bdf4166d8ede9ddf4c47604f1f5b06",
+  "anchor": [
+   32,
+   32
+  ],
+  "detail": null
+ },
+ {
+  "frame": 44,
+  "source": 130,
+  "old": [
+   16,
+   16
+  ],
+  "original": "6024cd377887a45c7f9b2c1c68303552ba383f5d435d16696c873afe259dadf0",
+  "name": "S4 4",
+  "width": 64,
+  "height": 64,
+  "pitch": 64,
+  "bytes": 4096,
+  "address": "0x80a58000",
+  "sha256": "c10f640ab4ad94b84db032b8fe3664e71034c3b0fd8a059352fdf5b1fc702f07",
+  "anchor": [
+   32,
+   32
+  ],
+  "detail": null
+ },
+ {
+  "frame": 45,
+  "source": 119,
+  "old": [
+   20,
+   16
+  ],
+  "original": "d25e84ec1a9a852bb3bb3b0bb84170da32e232c5b80cd24e18e4de8742a34954",
+  "name": "flock0",
+  "width": 40,
+  "height": 32,
+  "pitch": 64,
+  "bytes": 2048,
+  "address": "0x80a5a000",
+  "sha256": "f842833aedfa76bd2c72286efbf8d84cb5fb519b6bf739fc1f66ca4d356573b1",
+  "anchor": [
+   20,
+   16
+  ],
+  "detail": null
+ },
+ {
+  "frame": 46,
+  "source": 121,
+  "old": [
+   20,
+   16
+  ],
+  "original": "bb3a61d91d5b85dcae220f099b80282cedaace602fa555a6827ed5039690e565",
+  "name": "flock1",
+  "width": 40,
+  "height": 32,
+  "pitch": 64,
+  "bytes": 2048,
+  "address": "0x80a5c000",
+  "sha256": "5d5e375ee7d2bd204dd1a59a5ae6c15235825c06ac59dad58af6536cb666cb6c",
+  "anchor": [
+   20,
+   16
+  ],
+  "detail": null
+ }
+]

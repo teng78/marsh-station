@@ -1,0 +1,32 @@
+LIVE TOUR  /  S2 TERMINAL  /  TEMPORARY RAMFS
+ESC EXIT  /  NO FLASH ACCESS
+
+s2> ls /programs
+sort.c
+fib.c
+hello.c
+fire.c
+water.c
+stars.c
+s2> echo RV32I online > note
+s2> cat note
+RV32I online
+s2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+PASS 69 commands, 13 launches, 6 exact sources, 4 exits, demo=16120 ms, mount count=1

@@ -1,0 +1,22 @@
+#-----------------------------------------------------------
+# xsim v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Sun Dec 20 01:52:41 2026
+# Process ID: 38112
+# Current directory: out/sim_surface12
+# Command line: xsim.exe -mode tcl -source {xsim.dir/surface12/xsim_script.tcl}
+# Log file: out/sim_surface12/xsim.log
+# Journal file: out/sim_surface12\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/surface12/xsim_script.tcl
+# xsim {surface12} -autoloadwcfg -runall
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+run -all
+active clocks=     535990 samples= 26799 fifo= 254/ 512 writes=     60000
+PASS R5 C bilinear heat, no texture reads, concurrent 480000 px, peak=  531019 cycles, atlas bursts=          0 audio bytes=     13824 samples= 26799 low/high= 254/ 512 starved=    0
+$finish called at time : 1072262 ns : File "sim/surface.sv" Line 71
+run: Time (s): cpu = 00:00:02 ; elapsed = 00:00:12 . Memory (MB): peak = 924.902 ; gain = 0.000
+exit
+INFO: [Common 17-206] Exiting xsim at Sun Dec 20 01:53:01 2026...

@@ -1,0 +1,26 @@
+#-----------------------------------------------------------
+# xsim v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Sun Dec 20 01:54:32 2026
+# Process ID: 4184
+# Current directory: out/sim_bad12
+# Command line: xsim.exe -mode tcl -source {xsim.dir/bad12/xsim_script.tcl}
+# Log file: out/sim_bad12/xsim.log
+# Journal file: out/sim_bad12\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/bad12/xsim_script.tcl
+# xsim {bad12} -autoloadwcfg -runall
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+run -all
+REJECT as expected db pc=00000404
+REJECT as expected dc pc=000000d4
+REJECT as expected d1 pc=000003e8
+REJECT as expected d3 pc=000003e8
+REJECT as expected dd pc=000004a0
+PASS R1 MIG/SPI timeout, bad magic/header/content, recovery
+$finish called at time : 5680670 ns : File "sim/bad.sv" Line 119
+run: Time (s): cpu = 00:00:03 ; elapsed = 00:00:32 . Memory (MB): peak = 929.902 ; gain = 0.000
+exit
+INFO: [Common 17-206] Exiting xsim at Sun Dec 20 01:55:11 2026...

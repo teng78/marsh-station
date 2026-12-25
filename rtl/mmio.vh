@@ -1,0 +1,13 @@
+`define S2_BASE 20'h00700
+`define S2_CONTROL 12'h000
+`define S2_STATUS 12'h004
+`define S2_CRC 12'h008
+`define S2_LEVEL 12'h00c
+`define S2_ARM 12'h010
+`define S2_ACTION 12'h014
+`define S2_TRACE 12'h018
+`define S2_SERVICE 12'h01c
+`define S2_PEAK 12'h020
+`define S2_ELAPSED 12'h024
+`define S2_TX 12'h800
+`define S2_DATA 12'h400

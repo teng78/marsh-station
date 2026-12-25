@@ -1,0 +1,32 @@
+
+boot/hello.elf:     file format elf32-littleriscv
+
+
+Disassembly of section .text:
+
+80000000 <_start>:
+80000000:	00400117          	auipc	sp,0x400
+80000004:	00010113          	mv	sp,sp
+80000008:	00200297          	auipc	t0,0x200
+8000000c:	ff828293          	addi	t0,t0,-8 # 80200000 <H1_CODE_END>
+80000010:	80400417          	auipc	s0,0x80400
+80000014:	ff040413          	addi	s0,s0,-16 # 400000 <H1_GPIO_BASE>
+80000018:	0002a303          	lw	t1,0(t0)
+8000001c:	6c6c63b7          	lui	t2,0x6c6c6
+80000020:	54838393          	addi	t2,t2,1352 # 6c6c6548 <H1_DDR_SIZE+0x646c6548>
+80000024:	02731263          	bne	t1,t2,80000048 <fail>
+80000028:	03c2a303          	lw	t1,60(t0)
+8000002c:	00031e63          	bnez	t1,80000048 <fail>
+80000030:	0a300393          	li	t2,163
+80000034:	fe712e23          	sw	t2,-4(sp) # 803ffffc <H1_DATA_END+0xfffc>
+80000038:	ffc12303          	lw	t1,-4(sp)
+8000003c:	00731663          	bne	t1,t2,80000048 <fail>
+80000040:	00742423          	sw	t2,8(s0)
+
+80000044 <hold>:
+80000044:	0000006f          	j	80000044 <hold>
+
+80000048 <fail>:
+80000048:	0ee00393          	li	t2,238
+8000004c:	00742423          	sw	t2,8(s0)
+80000050:	ff9ff06f          	j	80000048 <fail>

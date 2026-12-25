@@ -1,0 +1,50 @@
+#-----------------------------------------------------------
+# xsim v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Sun Dec 20 01:50:51 2026
+# Process ID: 39080
+# Current directory: out/sim_shot12
+# Command line: xsim.exe -mode tcl -source {xsim.dir/shot12/xsim_script.tcl}
+# Log file: out/sim_shot12/xsim.log
+# Journal file: out/sim_shot12\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/shot12/xsim_script.tcl
+# xsim {shot12} -autoloadwcfg -runall
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+run -all
+t=0ms event=1 samples=1080
+t=100ms event=2 samples=1080
+t=200ms event=3 samples=1080
+t=300ms event=4 samples=1080
+t=400ms event=5 samples=1080
+t=500ms event=6 samples=1080
+t=600ms event=7 samples=1080
+t=700ms event=8 samples=1080
+t=800ms event=9 samples=1080
+t=900ms event=10 samples=1080
+t=1000ms event=11 samples=1080
+t=1100ms event=12 samples=1080
+t=1200ms event=13 samples=1080
+t=1300ms event=14 samples=1080
+t=1400ms event=15 samples=1080
+t=1500ms event=16 samples=1080
+t=1600ms event=17 samples=1080
+t=1700ms event=18 samples=1080
+t=1800ms event=19 samples=1080
+t=1900ms event=20 samples=1080
+t=2000ms event=21 samples=1080
+t=2100ms event=22 samples=1080
+t=2200ms event=23 samples=1080
+t=2300ms event=24 samples=1080
+t=2400ms event=25 samples=1080
+t=2500ms event=26 samples=1080
+t=2600ms event=27 samples=1080
+t=2700ms event=28 samples=1080
+t=2800ms event=29 samples=1080
+t=2900ms event=30 samples=1080
+PASS R1 30 complete shots, 21 chunks, 8400 identical samples/32 DMA bursts, pause, mix, stop
+$finish called at time : 9120300 ns : File "sim/shot.sv" Line 47
+exit
+INFO: [Common 17-206] Exiting xsim at Sun Dec 20 01:51:00 2026...

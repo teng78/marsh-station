@@ -1,0 +1,20 @@
+#-----------------------------------------------------------
+# xsim v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Sun Dec 20 01:52:11 2026
+# Process ID: 28640
+# Current directory: out/sim_aperture12
+# Command line: xsim.exe -mode tcl -source {xsim.dir/aperture12/xsim_script.tcl}
+# Log file: out/sim_aperture12/xsim.log
+# Journal file: out/sim_aperture12\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/aperture12/xsim_script.tcl
+# xsim {aperture12} -autoloadwcfg -runall
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+run -all
+PASS R2 aperture, 50 bands x 19200 bytes, includes upper-left and lower-right in both planes
+$finish called at time : 1920608 ns : File "sim/aperture.sv" Line 35
+exit
+INFO: [Common 17-206] Exiting xsim at Sun Dec 20 01:52:21 2026...

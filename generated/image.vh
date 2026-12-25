@@ -1,0 +1,7 @@
+`define IMAGE_SIZE 672256
+`define PREFIX 287216
+`define MUSIC_OFFSET 124656
+`define MAP64 6016
+`define MAP16 5516
+`define MAP4 8988
+`define WORDS 1586
