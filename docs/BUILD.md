@@ -1,6 +1,6 @@
 # 构建与测试
 
-R12b 以 Nexys A7-100T 为目标，器件为 `xc7a100tcsg324-1`。只体验桌面时可直接[下载位流](../out/r12b/candidate.bit?raw=true)，操作见[项目首页](../README.md)。
+Marsh Station 以 Nexys A7-100T 为目标，器件为 `xc7a100tcsg324-1`。只体验桌面时可直接[下载位流](../out/r12b/candidate.bit?raw=true)，操作见[项目首页](../README.md)。
 
 ## 工程入口
 
@@ -51,4 +51,4 @@ vivado.bat -mode batch -nojournal -log out/r12repeat.log -source scripts/build.t
 
 ## 验证范围
 
-[实验报告](Marsh-Station-R12b.pdf)和回传图取自 R12b 实板记录。原始位流、构建输入及测试文件保持不变。公开版将开发板标识改为本地配置，重新编译了 Windows 查看器，省略历史回滚位流、开发机缓存和完整串口录像。部分历史归档脚本依赖这些额外数据。
+[实验报告](Marsh-Station-R12b.pdf)和回传图取自 Marsh Station 实板记录。原始位流、构建输入及测试文件保持不变。公开版将开发板标识改为本地配置，重新编译了 Windows 查看器，省略历史回滚位流、开发机缓存和原始串口数据流。部分历史归档脚本依赖这些额外数据。

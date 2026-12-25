@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 407" width="1160" height="407" role="img" aria-label="XSim 写事务的四个握手时刻">
+<title>XSim 写事务的四个握手时刻</title>
+<defs><pattern id="dots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#263555"/></pattern><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto-start-reverse"><path d="M0 0L6 3L0 6Z" fill="#57dcca"/></marker></defs>
+<rect width="100%" height="100%" rx="16" fill="#0d192e"/><rect width="100%" height="100%" rx="16" fill="url(#dots)"/>
+<g font-family="Inter, Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="38" y="47" font-size="22" fill="#67e6d4" text-anchor="start" font-weight="600" font-family="Consolas, Courier New, monospace">XSim   /   AXI WRITE</text>
+<text x="1122" y="47" font-size="20" fill="#aec1d8" text-anchor="end" font-weight="500" font-family="Consolas, Courier New, monospace">PORT 2     ·     10 ns / cycle</text>
+<path d="M267 107V348" fill="none" stroke="#2b3b59" stroke-width="1.5"/>
+<text x="267" y="90" font-size="21" fill="#aec1d8" text-anchor="middle" font-weight="500" font-family="Consolas, Courier New, monospace">225</text>
+<path d="M377 107V348" fill="none" stroke="#635347" stroke-width="2"/>
+<text x="377" y="90" font-size="21" fill="#ffcf83" text-anchor="middle" font-weight="500" font-family="Consolas, Courier New, monospace">235</text>
+<path d="M487 107V348" fill="none" stroke="#2b3b59" stroke-width="1.5"/>
+<text x="487" y="90" font-size="21" fill="#aec1d8" text-anchor="middle" font-weight="500" font-family="Consolas, Courier New, monospace">245</text>
+<path d="M597 107V348" fill="none" stroke="#2b3b59" stroke-width="1.5"/>
+<text x="597" y="90" font-size="21" fill="#aec1d8" text-anchor="middle" font-weight="500" font-family="Consolas, Courier New, monospace">255</text>
+<path d="M707 107V348" fill="none" stroke="#635347" stroke-width="2"/>
+<text x="707" y="90" font-size="21" fill="#ffcf83" text-anchor="middle" font-weight="500" font-family="Consolas, Courier New, monospace">265</text>
+<path d="M817 107V348" fill="none" stroke="#2b3b59" stroke-width="1.5"/>
+<text x="817" y="90" font-size="21" fill="#aec1d8" text-anchor="middle" font-weight="500" font-family="Consolas, Courier New, monospace">275</text>
+<path d="M927 107V348" fill="none" stroke="#635347" stroke-width="2"/>
+<text x="927" y="90" font-size="21" fill="#ffcf83" text-anchor="middle" font-weight="500" font-family="Consolas, Courier New, monospace">285</text>
+<path d="M1037 107V348" fill="none" stroke="#635347" stroke-width="2"/>
+<text x="1037" y="90" font-size="21" fill="#ffcf83" text-anchor="middle" font-weight="500" font-family="Consolas, Courier New, monospace">295</text>
+<text x="39" y="90" font-size="20" fill="#aec1d8" text-anchor="start" font-weight="500" font-family="Consolas, Courier New, monospace">t / ns</text>
+<text x="38" y="148" font-size="22" fill="#f3f7ff" text-anchor="start" font-weight="600" font-family="Consolas, Courier New, monospace">AWVALID</text>
+<rect x="267" y="127" width="110" height="26" fill="#173d4e" stroke="#173d4e" stroke-width="2" rx="0"/>
+<path d="M212 153H267v-26H377v26H1092" fill="none" stroke="#67e6d4" stroke-width="3"/>
+<circle cx="377" cy="127" r="6" fill="#ffcf83"/>
+<text x="377" y="383" font-size="21" fill="#ffcf83" text-anchor="middle" font-weight="500">地址接收</text>
+<text x="38" y="209" font-size="22" fill="#f3f7ff" text-anchor="start" font-weight="600" font-family="Consolas, Courier New, monospace">WVALID</text>
+<rect x="267" y="188" width="440" height="26" fill="#173d4e" stroke="#173d4e" stroke-width="2" rx="0"/>
+<path d="M212 214H267v-26H707v26H1092" fill="none" stroke="#67e6d4" stroke-width="3"/>
+<circle cx="707" cy="188" r="6" fill="#ffcf83"/>
+<text x="707" y="383" font-size="21" fill="#ffcf83" text-anchor="middle" font-weight="500">数据接收</text>
+<text x="38" y="270" font-size="22" fill="#f3f7ff" text-anchor="start" font-weight="600" font-family="Consolas, Courier New, monospace">BREADY</text>
+<rect x="707" y="249" width="220" height="26" fill="#173d4e" stroke="#173d4e" stroke-width="2" rx="0"/>
+<path d="M212 275H707v-26H927v26H1092" fill="none" stroke="#67e6d4" stroke-width="3"/>
+<circle cx="927" cy="249" r="6" fill="#ffcf83"/>
+<text x="927" y="383" font-size="21" fill="#ffcf83" text-anchor="middle" font-weight="500">响应接收</text>
+<text x="38" y="331" font-size="22" fill="#f3f7ff" text-anchor="start" font-weight="600" font-family="Consolas, Courier New, monospace">VALID [2]</text>
+<rect x="927" y="310" width="110" height="26" fill="#173d4e" stroke="#173d4e" stroke-width="2" rx="0"/>
+<path d="M212 336H927v-26H1037v26H1092" fill="none" stroke="#67e6d4" stroke-width="3"/>
+<circle cx="1037" cy="310" r="6" fill="#ffcf83"/>
+<text x="1037" y="383" font-size="21" fill="#ffcf83" text-anchor="middle" font-weight="500">应答取走</text>
+</g></svg>

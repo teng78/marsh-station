@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 486" width="1160" height="486" role="img" aria-label="共享 DDR2 的三条访问路径">
+<title>共享 DDR2 的三条访问路径</title>
+<defs><pattern id="dots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#263555"/></pattern><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto-start-reverse"><path d="M0 0L6 3L0 6Z" fill="#57dcca"/></marker></defs>
+<rect width="100%" height="100%" rx="16" fill="#0d192e"/><rect width="100%" height="100%" rx="16" fill="url(#dots)"/>
+<g font-family="Inter, Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="40" y="52" font-size="21" fill="#67e6d4" text-anchor="start" font-weight="600" font-family="Consolas, Courier New, monospace">01   REQUESTERS</text>
+<text x="396" y="52" font-size="21" fill="#67e6d4" text-anchor="start" font-weight="600" font-family="Consolas, Courier New, monospace">02   CDC</text>
+<text x="623" y="52" font-size="21" fill="#67e6d4" text-anchor="start" font-weight="600" font-family="Consolas, Courier New, monospace">03   FABRIC</text>
+<text x="917" y="52" font-size="21" fill="#67e6d4" text-anchor="start" font-weight="600" font-family="Consolas, Courier New, monospace">04   MEMORY</text>
+<rect x="38" y="81" width="286" height="104" fill="#162945" stroke="#324767" stroke-width="2" rx="12"/>
+<text x="181" y="124" font-size="24" fill="#f6f9ff" text-anchor="middle" font-weight="600">CPU · 指令 / 数据缓存</text>
+<text x="181" y="158" font-size="20" fill="#aec1d8" text-anchor="middle" font-weight="400">50 MHz  ·  System</text>
+<rect x="393" y="81" width="146" height="104" fill="#142f41" stroke="#2d656c" stroke-width="2" rx="12"/>
+<text x="466" y="124" font-size="23" fill="#67e6d4" text-anchor="middle" font-weight="600">异步 FIFO</text>
+<text x="466" y="158" font-size="18" fill="#aec1d8" text-anchor="middle" font-weight="400">命令 / 应答</text>
+<path d="M331 133H386" fill="none" stroke="#67e6d4" stroke-width="2.8" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<path d="M546 133H614" fill="none" stroke="#67e6d4" stroke-width="2.8" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="580" y="119" font-size="18" fill="#aec1d8" text-anchor="middle" font-weight="500" font-family="Consolas, Courier New, monospace">P0</text>
+<rect x="38" y="211" width="286" height="104" fill="#162945" stroke="#324767" stroke-width="2" rx="12"/>
+<text x="181" y="254" font-size="24" fill="#f6f9ff" text-anchor="middle" font-weight="600">图形与音频 DMA</text>
+<text x="181" y="288" font-size="20" fill="#aec1d8" text-anchor="middle" font-weight="400">50 MHz  ·  System</text>
+<rect x="393" y="211" width="146" height="104" fill="#142f41" stroke="#2d656c" stroke-width="2" rx="12"/>
+<text x="466" y="254" font-size="23" fill="#67e6d4" text-anchor="middle" font-weight="600">异步 FIFO</text>
+<text x="466" y="288" font-size="18" fill="#aec1d8" text-anchor="middle" font-weight="400">命令 / 应答</text>
+<path d="M331 263H386" fill="none" stroke="#67e6d4" stroke-width="2.8" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<path d="M546 263H614" fill="none" stroke="#67e6d4" stroke-width="2.8" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="580" y="249" font-size="18" fill="#aec1d8" text-anchor="middle" font-weight="500" font-family="Consolas, Courier New, monospace">P1</text>
+<rect x="38" y="341" width="286" height="104" fill="#162945" stroke="#324767" stroke-width="2" rx="12"/>
+<text x="181" y="384" font-size="24" fill="#f6f9ff" text-anchor="middle" font-weight="600">VGA 行预取</text>
+<text x="181" y="418" font-size="20" fill="#aec1d8" text-anchor="middle" font-weight="400">40 MHz  ·  Pixel</text>
+<rect x="393" y="341" width="146" height="104" fill="#142f41" stroke="#2d656c" stroke-width="2" rx="12"/>
+<text x="466" y="384" font-size="23" fill="#67e6d4" text-anchor="middle" font-weight="600">异步 FIFO</text>
+<text x="466" y="418" font-size="18" fill="#aec1d8" text-anchor="middle" font-weight="400">命令 / 应答</text>
+<path d="M331 393H386" fill="none" stroke="#67e6d4" stroke-width="2.8" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<path d="M546 393H614" fill="none" stroke="#67e6d4" stroke-width="2.8" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="580" y="379" font-size="18" fill="#aec1d8" text-anchor="middle" font-weight="500" font-family="Consolas, Courier New, monospace">P2</text>
+<rect x="621" y="81" width="218" height="364" fill="#1e2949" stroke="#626398" stroke-width="2" rx="12"/>
+<text x="730" y="138" font-size="30" fill="#c1afff" text-anchor="middle" font-weight="600">轮转仲裁</text>
+<text x="730" y="177" font-size="21" fill="#aec1d8" text-anchor="middle" font-weight="500" font-family="Consolas, Courier New, monospace">Round-robin</text>
+<path d="M651 208H810" fill="none" stroke="#495478" stroke-width="2"/>
+<text x="730" y="255" font-size="22" fill="#e4ebff" text-anchor="middle" font-weight="500">地址与边界检查</text>
+<text x="730" y="301" font-size="22" fill="#e4ebff" text-anchor="middle" font-weight="500">AXI 通道握手</text>
+<text x="730" y="347" font-size="22" fill="#e4ebff" text-anchor="middle" font-weight="500">应答归属</text>
+<text x="730" y="409" font-size="21" fill="#c1afff" text-anchor="middle" font-weight="600" font-family="Consolas, Courier New, monospace">81.25 MHz</text>
+<rect x="915" y="81" width="206" height="142" fill="#293049" stroke="#937b62" stroke-width="2" rx="12"/>
+<text x="1018" y="131" font-size="30" fill="#ffcf83" text-anchor="middle" font-weight="600">MIG</text>
+<text x="1018" y="166" font-size="21" fill="#ecf6ff" text-anchor="middle" font-weight="600">AXI · 128 bit</text>
+<text x="1018" y="196" font-size="18" fill="#aec1d8" text-anchor="middle" font-weight="400" font-family="Consolas, Courier New, monospace">16 B / beat</text>
+<path d="M846 152H908" fill="none" stroke="#67e6d4" stroke-width="2.8" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<path d="M1018 230V296" fill="none" stroke="#67e6d4" stroke-width="2.8" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<rect x="915" y="303" width="206" height="142" fill="#293049" stroke="#937b62" stroke-width="2" rx="12"/>
+<text x="1018" y="358" font-size="30" fill="#ffcf83" text-anchor="middle" font-weight="600">DDR2</text>
+<text x="1018" y="405" font-size="26" fill="#ecf6ff" text-anchor="middle" font-weight="500">128 MiB</text>
+</g></svg>
